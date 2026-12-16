@@ -1,0 +1,13 @@
+/* .big-box p {
+    background-color: red;
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+} */
+.box {
+    background-color: rgb(168, 10, 10);
+    padding: 30px;
+    margin: 20px;
+    border-radius: 30px;
+    
+}

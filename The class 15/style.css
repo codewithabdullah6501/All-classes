@@ -1,0 +1,139 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --pink-color: rgb(218, 71, 95);
+--F40: 40px;
+}
+.wrapper .box1 p{
+color: var(--pink-color)
+font-size: var(--F40)
+}
+.wrapper .box2 p{
+    color: var(--pink-color)
+}
+.wrapper .box3 p{
+color: var(--pink-color)
+}
+.wrapper .box4 p{
+    color: var(--pink-color)
+}
+.wrapper .box5 p{
+color: var(--pink-color)
+}
+.wrapper .box6 p{
+    color: var(--pink-color)
+}
+.wrapper .box7 p{
+color: var(--pink-color)
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .wrapper {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+}
+.wrapper .box1:hover , .box2:hover{
+    /* transform: scale(2 , 3); */
+    /* transform: skew(30deg); */
+    /* transform: rotate(30deg); */
+    /* transform: rotateX(50deg); */
+    /* transform: rotateY(50deg); */
+/* transform:translate(30px , -30px) */
+ */
+/* .wrapper .box1 , .box2 {
+    background-color: red;
+    height: 500px;
+    width: 500px;
+    border-radius: 10px;
+    border: 2px solid;
+    margin: 20px;
+animation: BGcolor 2s ease 2s infinite;
+animation: fontS 2s ease 2s infinite;
+} */
+
+
+
+/* @keyframes fontS {
+    0% {
+        font-size: 20px;
+        color: white;
+    }
+    25% {
+        font-size: 30px;
+        color: black;
+    }
+    50% {
+        font-size: 40px;
+        color: white;
+    }
+    75% {
+        font-size: 50px;
+        color: black;
+    }
+    100% {
+        font-size: 20px;
+        color: white;
+    }
+}
+@keyframes BGcolor {
+    0% {
+        background-color: red;
+    }
+    25% {
+        background-color: yellow;
+    }
+    50% {
+        background-color: green;
+    }
+    75% {
+        background-color: blue;
+    }
+    100% {
+        background-color: red;
+    }
+} */

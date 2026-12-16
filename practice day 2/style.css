@@ -1,0 +1,35 @@
+body div h1 {
+background-color: darkred;
+color: white;
+margin: 20px;
+padding: 20px;
+font-size: 50px;
+
+}
+body div h2 {
+    color: maroon;
+    margin: 20px;
+    font-size: 30px;
+}
+.box{
+    color: rgb(180, 11, 96);
+}
+body div img{
+    width: 600px;
+    border-radius: 60px;
+}
+body div p{
+    color: rgb(231, 3, 3);
+    background-color: rgb(233, 74, 140);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 40px;
+}
+body div h3{
+    color: maroon;
+    margin: 20px;
+font-size: 30px;
+}
+.box {
+color: firebrick;
+}

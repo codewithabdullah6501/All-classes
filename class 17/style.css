@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul li::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: -13px;
+    background-image: url(https://e7.pngegg.com/pngimages/270/706/png-clipart-check-mark-computer-icons-green-tick-mark-angle-text.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 10px;
+    width: 10px;
+    display: inline-block;
+}
+
+ul li {
+    position: relative;
+    margin-left: 50px;
+    list-style-type: none;
+}
+
+
+/* ul li:nth-child(3n){
+    background-color: maroon;
+    color: rgb(204, 102, 119);
+}
+ul li:nth-child(6){
+    background-color: magenta;
+    color: rgb(77, 13, 77);
+}
+ul li:nth-child(odd){
+    color: skyblue;
+    background-color: darkred;
+}
+ul li:last-child{
+    color: gray;
+    background-color: seagreen;
+} */

@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      font-weight: 300px;
+}
+.main-menu .container {
+max-width: 1920px;
+width: 90%;
+margin: 0 auto;
+}
+.main-menu .menu-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    margin-bottom: 20px;
+}
+.main-menu .menu-wrapper .logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.main-menu .menu-wrapper  nav ul {
+    display: flex;
+    gap: 40px;
+    list-style-type: none;
+}
+.main-menu .menu-wrapper nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+}
+.main-menu .menu-wrapper .icon img {
+    width: 80px;
+}
+.main-menu .menu-wrapper .icon{
+    display: none;
+}
+@media(max-width: 1100px){
+    .main-menu .menu-wrapper .icon  {
+        display: block;
+    }
+    .main-menu .menu-wrapper{
+    position: relative;
+    }
+    .main-menu .menu-wrapper nav {
+        display: none;
+        position: absolute;
+        top: 104px;
+        width: 100%;
+        background-color: rgb(2, 127, 185);
+        padding: 20px;
+        border-radius: 30px;
+    }
+    .main-menu .menu-wrapper nav ul{
+        flex-direction: column;
+    }
+    .main-menu .menu-wrapper.active nav{
+        display: block;
+    }
+    .main-menu .menu-wrapper nav ul li a {
+        font-weight: bold;
+    }
+}
+.top {
+    text-align: center;
+    padding: 100px 0;
+    background-image: url(images/home-banner.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 500px;
+}
+.top .top-content h2{
+    color: white;
+    width: 730px;
+    margin: auto;
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+.top .top-content p {
+    color: white;
+    font-size: 18px;
+    font-weight: 300px;
+}
+.top .top-content span {
+background-color: #c33f28;
+}

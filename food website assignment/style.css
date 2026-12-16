@@ -1,0 +1,644 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.header .header-links nav ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.header .header-links nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.header .header-social {
+    gap: 40px;
+    display: flex;
+}
+
+/* ======================================= header css end ======================================= */
+
+
+
+.hot-recipies {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #E7FAFE;
+}
+
+.hot-recipies .recipies-left {
+    width: 50%;
+    margin: 20px;
+    padding: 20px;
+    position: relative;
+}
+
+.hot-recipies .recipies-left-top p:nth-child(1) {
+    font-size: 14px;
+    margin-bottom: 30px;
+    background-color: white;
+    display: inline-block;
+    padding: 15px 13px 20px 57px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hot-recipies .recipies-left-top p:nth-child(1)::before {
+    content: "";
+    background-image: url(images/letter.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 29px;
+    left: 43px;
+}
+
+.hot-recipies .recipies-left .recipies-left-top h2 {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+.hot-recipies .recipies-left .recipies-left-top p:nth-child(3) {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.hot-recipies .recipies-left .recipies-left-para {
+    display: flex;
+    gap: 32px;
+    position: relative;
+}
+
+.hot-recipies .recipies-left .recipies-left-para p {
+    font-size: 14px;
+    background-color: white;
+    padding: 12px 12px 16px 50px;
+    margin-bottom: 104px;
+    border-radius: 25px;
+}
+
+.hot-recipies .recipies-left .recipies-left-para p::before {
+    content: "";
+    background-image: url(images/clock.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 4px;
+    left: 17px;
+}
+
+.hot-recipies .recipies-left .recipies-left-bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hot-recipies .recipies-left .recipies-left-bottom .recipies-left-person {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+}
+
+.hot-recipies .recipies-left .recipies-left-bottom .recipies-left-button {
+    background-color: black;
+    border-radius: 20px;
+    padding: 21px 75px 22px 37px;
+    text-align: center;
+    position: relative;
+}
+
+.hot-recipies .recipies-left .recipies-left-bottom .recipies-left-button a {
+    text-decoration: none;
+    text-align: center;
+    color: white;
+}
+
+.hot-recipies .recipies-left .recipies-left-bottom .recipies-left-button a::after {
+    content: "";
+    background-image: url(images/play-sign.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 16px;
+    right: 30px;
+}
+
+.hot-recipies .recipies-right {
+    width: 50%
+}
+
+.hot-recipies .recipies-right .moving-top {
+    position: relative;
+}
+
+.hot-recipies .recipies-right .moving-top img {
+    position: absolute;
+    bottom: 440px;
+    left: -10px;
+}
+
+/* ======================================= top css end ======================================= */
+.categories {
+    margin-top: 50px;
+    padding: 20px;
+
+}
+
+.categories .top-categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.categories .top-categories h2 {
+    font-size: 48px;
+}
+
+.categories .top-categories a {
+    background-color: #E7FAFE;
+    border-radius: 20px;
+    padding: 21px 27px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.categories .categories-wrapper {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 60px;
+    text-align: center;
+}
+
+.categories .categories-wrapper h4 {
+    margin-top: 50px;
+    font-size: 18px;
+}
+
+.categories .categories-wrapper .per-category {
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.categories .categories-wrapper .per-category:nth-child(1) {
+    background: #c5dbcf;
+    background: linear-gradient(0deg, rgba(197, 219, 207, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+.categories .categories-wrapper .per-category:nth-child(2) {
+    background: #99ffc9;
+    background: linear-gradient(0deg, rgba(153, 255, 201, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+.categories .categories-wrapper .per-category:nth-child(3) {
+    background: #fabcb9;
+    background: linear-gradient(0deg, rgba(250, 188, 185, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+.categories .categories-wrapper .per-category:nth-child(4) {
+    background: #fad3a0;
+    background: linear-gradient(0deg, rgba(250, 211, 160, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+.categories .categories-wrapper .per-category:nth-child(5) {
+    background: #faeba0;
+    background: linear-gradient(0deg, rgba(250, 235, 160, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+.categories .categories-wrapper .per-category:nth-child(6) {
+    background: #edb7a6;
+    background: linear-gradient(0deg, rgba(237, 183, 166, 1) 2%, rgba(255, 255, 255, 1) 100%);
+}
+
+/* ======================================= categories css end ======================================= */
+
+.simple {
+    margin-top: 50px;
+}
+
+.simple .top-simple {
+    text-align: center;
+}
+
+.simple .top-simple h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.simple .top-simple p {
+    font-size: 16px;
+    width: 700px;
+    margin: auto;
+    margin-bottom: 52px;
+}
+
+.simple .simple-wrapper .per-simple .simple-para {
+    position: relative;
+}
+
+.simple .simple-wrapper .per-simple .simple-para p {
+    font-size: 14px;
+    padding: 12px 12px 16px 50px;
+    margin-bottom: 104px;
+    display: inline-block;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.simple .simple-wrapper .per-simple .simple-para p::before {
+    content: "";
+    background-image: url(images/clock.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 4px;
+    left: 17px;
+}
+
+.simple .simple-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.simple .simple-wrapper .per-simple {
+    padding: 24px;
+    background-color: #E7FAFE;
+    border-radius: 30px;
+    position: relative;
+    height: 432px;
+    width: 33%;
+}
+
+.simple .simple-wrapper .per-simple .simple-img img {
+    border-radius: 30px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.simple .simple-wrapper .per-simple .simple-img {
+    width: 98%;
+}
+
+.simple .simple-wrapper .per-simple .simple-img::after {
+    content: "";
+    background-image: url(images/heart.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 32px;
+    right: 40px;
+}
+
+.simple .simple-wrapper .per-simple h4 {
+    font-size: 24px;
+}
+
+.simple .simple-wrapper .poster-extra img {
+    height: 432px;
+    width: 400px;
+}
+
+/* ======================================= simple css end ======================================= */
+.everyone {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.everyone .everyone-left {
+    width: 50%;
+    margin: 20px;
+    padding: 20px;
+    position: relative;
+}
+
+.everyone .everyone-left .everyone-left-top h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    width: 550px;
+    font-weight: bold;
+}
+
+.everyone .everyone-left .everyone-left-top p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.everyone .everyone-left .everyone-left-top button {
+    padding: 21px 53px;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    margin-top: 72px;
+}
+
+.everyone .everyone-right {
+    width: 50%
+}
+
+/* ======================================= everyone css end ======================================= */
+.instagram .insta-top {
+    text-align: center;
+}
+
+.instagram .insta-top h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.instagram .insta-top p {
+    font-size: 16px;
+    width: 700px;
+    margin: auto;
+    margin-bottom: 52px;
+}
+
+.instagram .insta-posts {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.instagram .insta-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.instagram .insta-button button {
+    padding: 21px 71px 22px 32px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    margin-top: 80px;
+    border: none;
+}
+
+.instagram .insta-button button::after {
+    content: "";
+    background-image: url(images/insta-button.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 80px;
+    right: 575px;
+}
+
+/* ======================================= instagram css end ======================================= */
+.delicious .top-delicious {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 32px;
+    margin-top: 60px;
+    gap: 153px;
+}
+
+.delicious .top-delicious h2 {
+    font-size: 48px;
+}
+
+.delicious .top-delicious p {
+    font-size: 16px;
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-para {
+    position: relative;
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-para p {
+    font-size: 14px;
+    padding: 12px 12px 16px 50px;
+    margin-bottom: 104px;
+    display: inline-block;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-para p::before {
+    content: "";
+    background-image: url(images/clock.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    top: 4px;
+    left: 17px;
+}
+
+.delicious .delicious-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.delicious .delicious-wrapper .per-delicious {
+    padding: 24px;
+    background-color: #E7FAFE;
+    border-radius: 30px;
+    position: relative;
+    height: 350px;
+    width: 33%;
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-img img {
+    border-radius: 30px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-img {
+    width: 98%;
+}
+
+.delicious .delicious-wrapper .per-delicious .delicious-img::after {
+    content: "";
+    background-image: url(images/heart.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 32px;
+    right: 40px;
+}
+
+.delicious .delicious-wrapper .per-delicious h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* ======================================= delicious css end ======================================= */
+.inbox {
+    position: relative;
+    height: 450px;
+    background-color: #E7FAFE;
+
+}
+
+.inbox .inbox-content {
+    background-color: #E7FAFE;
+    padding: 30px;
+    margin-top: 150px;
+}
+
+.inbox .inbox-content .inbox-top {
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 32px;
+    margin-top: 60px;
+}
+
+.inbox .inbox-content .inbox-top h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.inbox .inbox-content .inbox-top p {
+    font-size: 16px;
+    width: 600px;
+    margin: auto;
+}
+
+.inbox .inbox-content .inbox-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.inbox .inbox-content .inbox-bottom input {
+    padding: 32px 314px 32px 32px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    width: 600px;
+}
+
+.inbox .inbox-content .inbox-bottom button {
+    padding: 22px 47px;
+    border: none;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 10px;
+    right: 430px;
+}
+
+.inbox .inbox-img-one {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.inbox .inbox-img-two {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+/* ======================================= inbox css end ======================================= */
+
+.footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    margin-top: 150px;
+    margin-bottom: 40px;
+}
+
+.footer .footer-content .footer-content-left p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.footer .footer-content .footer-content-right nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    list-style-type: none;
+}
+
+.footer .footer-content .footer-content-right nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.footer .footer-bottom-end {
+    text-align: center;
+}
+
+.footer .footer-bottom-end p span {
+    color: rgb(224, 100, 100);
+}
+
+.footer .footer-image {
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+    margin-top: 10px;
+    padding: 30px;
+}

@@ -1,0 +1,498 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*=============================== header css start =============================== */
+.head {
+    display: flex;
+    padding: 20px;
+    gap: 600px;
+    background-color: white;
+    margin-bottom: 60px;
+}
+.head .left-side {
+    display: flex;
+    gap: 40px;
+    justify-content: flex-start;
+    align-items: center;
+}
+.head .right-side  {
+display: flex;
+justify-content: flex-end;
+align-items: center;
+gap: 10px;
+}
+.head .left-side .head-links a{
+text-decoration: none;
+color: black;
+gap: 30px;
+margin: 0px 20px;
+  font-family: "manrope", sans-serif;
+
+}
+.head .right-side .b1 {
+    color: black;
+    border: none;
+    border-radius: 10px;
+  font-family: "manrope", sans-serif;
+}
+.head .right-side .b2 {
+padding: 10px;
+  font-family: "manrope", sans-serif;
+
+background-color: #4D77FF;
+border: none;
+border-radius: 10px;
+color: white;
+}
+/*=============================== header css end =============================== */
+.top-web {
+    display: flex;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+.top-web .main-left-side {
+    width: 50%;
+}
+.top-web .main-left-side h2 {
+    font-size: 54px;
+    margin-bottom: 20px;
+  font-family: "manrope", sans-serif;
+}
+.top-web .main-left-side p {
+    font-size: 14px;
+  font-family: "manrope", sans-serif;
+
+}
+.top-web .main-left-side h2 span {
+    color: #4D77FF;
+}
+
+.top-web .main-left-side button {
+padding: 10px 30px;
+background-color: #4D77FF;
+color: white;
+border-radius: 10px;
+border: none;
+margin-top: 20px;
+  font-family: "manrope", sans-serif;
+
+}
+.top-web .main-right-side {
+    width: 50%;
+    position: relative;
+} 
+.top-web .main-right-side .image-main {
+    background-image: url(images/back1.png);
+    background-repeat: no-repeat;
+
+}
+.top-web .main-right-side .image-main img {
+height: 392px;
+width: 600px;
+}
+.top-web .main-right-side .moving-content-main {
+    box-shadow: 2px 2px 5px 5px rgb(165, 156, 156);
+    width: 150px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+    height: 120px;
+    position: absolute;
+    top: 240px;
+    left: 40px;
+}
+.top-web .main-right-side .moving-content-main h3 {
+  font-family: "manrope", sans-serif;
+margin-bottom: 10px;
+font-size: 17px;
+}
+.top-web .main-right-side .moving-content-main h4 {
+  font-family: "manrope", sans-serif;
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #696969;
+}
+.top-web .main-right-side .moving-content-main button {
+  font-family: "manrope", sans-serif;
+padding: 5px 8px;
+background-color: #4D77FF;
+border-radius: 10px;
+border: none;
+color: white;
+}
+/*=============================== main css end =============================== */
+.solutions .top-content-solution {
+    text-align: center;
+    margin-top: 60px;
+}
+.solutions .top-content-solution p {
+    color: #4D77FF;
+  font-family: "manrope", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+.solutions .top-content-solution h3 {
+  font-family: "manrope", sans-serif;
+font-size: 32px;
+}
+.solutions .solution-box-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    margin: 20px;
+}
+.solutions .solution-box-wrapper .per-box-solution {
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    border-top: 3px solid #4D77FF;
+}
+.solutions .solution-box-wrapper .per-box-solution h4 {
+  font-family: "manrope", sans-serif;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  font-size: 14px;
+  
+}
+.solutions .solution-box-wrapper .per-box-solution p {
+  font-family: "manrope", sans-serif;
+font-size: 12px;
+}
+/*=============================== solutions css end =============================== */
+.copy-top-web {
+    display: flex;
+    padding: 20px;
+    margin-top: 90px;
+}
+.copy-top-web .main-left-side-copy {
+    width: 50%;
+}
+.copy-top-web .main-left-side-copy h2 {
+    font-size: 54px;
+    margin-bottom: 20px;
+  font-family: "manrope", sans-serif;
+}
+.copy-top-web .main-left-side-copy p {
+    font-size: 14px;
+  font-family: "manrope", sans-serif;
+
+}
+.copy-top-web .main-left-side-copy button {
+padding: 10px 30px;
+background-color: #4D77FF;
+color: white;
+border-radius: 10px;
+border: none;
+margin-top: 20px;
+  font-family: "manrope", sans-serif;
+
+}
+.copy-top-web .main-right-side-copy {
+    width: 50%;
+    position: relative;
+} 
+.copy-top-web .main-right-side-copy .image-copy {
+    background-image: url(images/back2.png);
+    background-repeat: no-repeat;
+
+}
+.copy-top-web .main-right-side-copy .image-copy img {
+height: 450px;
+width: 400px;
+margin-left: 200px;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy {
+    box-shadow: 2px 2px 5px 5px rgb(165, 156, 156);
+    width: 200px;
+    padding: 20px;
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+    height: 220px;
+    position: absolute;
+    top: 50px;
+    left: 60px;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy .moving-content-copy-top h3 {
+  font-family: "manrope", sans-serif;
+margin-bottom: 5px;
+font-size: 17px;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy .moving-content-copy-bottom h3 {
+  font-family: "manrope", sans-serif;
+margin-bottom: 5px;
+font-size: 17px;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy .moving-content-copy-bottom h4 {
+  font-family: "manrope", sans-serif;
+margin-bottom: 5px;
+font-size: 14px;
+color: #696969;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy .moving-content-copy-top h4 {
+  font-family: "manrope", sans-serif;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+.copy-top-web .main-right-side-copy .moving-content-copy button {
+  font-family: "manrope", sans-serif;
+padding: 5px 8px;
+background-color: #4D77FF;
+border-radius: 10px;
+border: none;
+color: white;
+}
+.copy-top-web .main-left-side-copy .extra-copy-web .per-box-copy .box-copy{
+width: 20px;
+height: 20px;
+background-color: #4D77FF;
+border-radius: 10px;
+padding: 2px;
+}
+.copy-top-web .main-left-side-copy .extra-copy-web .per-box-copy {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.copy-top-web .main-left-side-copy .extra-para {
+  font-family: "manrope", sans-serif;
+font-size: 14px;
+color: #4D77FF;
+font-weight: 600;
+}
+/*=============================== find doctor css end =============================== */
+.schedule-web {
+    display: flex;
+    padding: 20px;
+    margin-top: 150px;
+    flex-direction: row-reverse;
+}
+.schedule-web .main-left-side-schedule {
+    width: 50%;
+}
+.schedule-web .main-left-side-schedule h2 {
+    font-size: 54px;
+    margin-bottom: 20px;
+  font-family: "manrope", sans-serif;
+}
+.schedule-web .main-left-side-schedule p {
+    font-size: 14px;
+  font-family: "manrope", sans-serif;
+
+}
+.schedule-web .main-left-side-schedule button {
+padding: 10px 30px;
+background-color: #4D77FF;
+color: white;
+border-radius: 10px;
+border: none;
+margin-top: 20px;
+  font-family: "manrope", sans-serif;
+
+}
+.schedule-web .main-right-side-schedule {
+    width: 50%;
+    position: relative;
+    border: 2px solid black;
+    border-radius: 200px;
+    margin-right: 60px;
+    overflow: hidden;
+    height: 400px;
+} 
+.schedule-web .main-right-side-schedule .image-copy img {
+height: 450px;
+width: 400px;
+margin-left: 200px;
+}
+
+.schedule-web .main-left-side-schedule .extra-copy-schedule .per-schedule-copy .box-schedule{
+width: 20px;
+height: 20px;
+background-color: #4D77FF;
+border-radius: 10px;
+padding: 2px;
+}
+.schedule-web .main-left-side-schedule .extra-copy-schedule .per-schedule-copy {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.schedule-web .main-left-side-schedule .extra-para {
+  font-family: "manrope", sans-serif;
+font-size: 14px;
+color: #4D77FF;
+font-weight: 600;
+}
+/*=============================== schedule css end =============================== */
+.rating .top-content-rating {
+    text-align: center;
+    margin-top: 150px;
+}
+.rating .top-content-rating h3 {
+  font-family: "manrope", sans-serif;
+font-size: 32px;
+width: 450px;
+margin: auto;
+}
+.rating .top-content-rating p {
+    color: #4D77FF;
+  font-family: "manrope", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+.rating .rating-box-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    margin: 20px;
+}
+.rating .rating-box-wrapper .per-box-rating {
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    border-top: 3px solid #4D77FF;
+}
+.rating .rating-box-wrapper .per-box-rating h2 {
+  font-family: "manrope", sans-serif;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  font-size: 32px;
+  text-align: center;
+}
+.rating .rating-box-wrapper .per-box-rating h3 {
+  font-family: "manrope", sans-serif;
+font-size: 14px;
+text-align: center;
+}
+.rating .rating-box-wrapper .per-box-rating h4 {
+  font-family: "manrope", sans-serif;
+font-size: 12px;
+text-align: center;
+color: #696969;
+margin-top: 10px;
+}
+/*=============================== rating css end =============================== */
+.feedback .top-content-feedback {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.feedback .top-content-feedback h3 {
+  font-family: "manrope", sans-serif;
+font-size: 32px;
+width: 500px;
+margin: auto;
+}
+.feedback .top-content-feedback p {
+    color: #4D77FF;
+  font-family: "manrope", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.feedback .feedback-wrapper {
+    display: flex;
+    padding: 20px;
+    margin-top: 50px;
+    flex-direction: row-reverse;
+}
+.feedback .feedback-wrapper .left-side-feedback {
+    width: 50%;
+}
+.feedback .feedback-wrapper .left-side-feedback .top-para {
+    font-size: 25px;
+  font-family: "manrope", sans-serif;
+width: 450px;
+}
+.feedback .feedback-wrapper .left-side-feedback .bottom-feedback {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.feedback .feedback-wrapper .left-side-feedback .bottom-feedback button {
+padding: 10px 30px;
+color: black;
+border: none;
+margin-top: 20px;
+font-size: 30px;
+font-weight: 600;
+  font-family: "manrope", sans-serif;
+}
+.feedback .feedback-wrapper .left-side-feedback .bottom-feedback .bottom-feedback-content h3 {
+  font-family: "manrope", sans-serif;
+  margin-top: 50px;
+  font-size: 20px;
+}
+.feedback .feedback-wrapper .left-side-feedback .bottom-feedback .bottom-feedback-content p {
+  font-family: "manrope", sans-serif;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #696969;
+  font-weight: 700;
+}
+
+.feedback .feedback-wrapper .right-side-feedback {
+    width: 50%;
+    margin-right: 60px;
+    height: 400px;
+} 
+.feedback .feedback-wrapper .right-side-feedback .image-feedback img {
+height: 400px;
+width: 400px;
+margin-left: 200px;
+}
+/*=============================== feedback css end =============================== */
+.footer .footer-wrapper {
+  display: flex;
+padding: 20px;
+margin-top: 100px;
+margin-right: 20px;
+margin-left: 20px;
+  gap: 30px;
+}
+.footer .footer-wrapper .footer-left {
+  width: 50%;
+}
+.footer .footer-wrapper .footer-left p {
+  font-family: "manrope", sans-serif;
+  font-size: 14px;
+  width: 400px;
+  margin-top: 10px;
+}
+.footer .footer-wrapper .footer-links-wrapper {
+  width: 50%;
+  display: flex;
+  justify-content: space-between;
+}
+.footer .footer-wrapper .footer-links-wrapper .footer-per-links nav li ul a {
+  font-family: "manrope", sans-serif;
+  font-size: 14px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  margin-top: 30px;
+  color: black;
+  list-style-type: none;
+  font-weight: 600;
+}
+.footer .footer-wrapper .footer-links-wrapper .footer-per-links h3 {
+  font-family: "manrope", sans-serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.footer .footer-wrapper .footer-links-wrapper .footer-per-links .social-media-images img{
+width: 25px;
+margin-right: 10px;
+}

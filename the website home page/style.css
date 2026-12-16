@@ -1,0 +1,93 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.main-home .home-wrapper {
+    display: flex;
+    padding: 30px 30px;
+    margin: 30px;
+    margin-top: 100px;
+    justify-content: center;
+}
+.main-home .home-wrapper .images img {
+    width: 600px;
+}
+.main-home .home-wrapper .heading h2 {
+font-size: 50px;
+margin: 20px;
+}
+.main-home .home-wrapper .images {
+text-align: center;
+}
+.main-home .home-wrapper .top-content {
+    padding: 20px;
+    margin: 40px;
+    gap: 50px;
+    font-size: 40px;
+    color: blue;
+    
+}
+.main-home .home-wrapper .top-content p{
+font-size: 20px;
+margin: 20px;
+}
+.main-home .home-wrapper .top-content button{
+background-color: blue;
+color: white;
+padding: 20px;
+margin: 10px;
+border-radius: 20px;
+}
+.main-home .home-wrapper .images button{
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding:10px;
+    margin: 10px;
+}
+.main-home .home-wrapper .images h4 {
+    font-size: 30px;
+}
+.main-home .home-wrapper .images p {
+ font-size: 20px;
+}
+
+/* partners */
+
+.partners .main-div .top-content-partners {
+margin: 30px; 
+padding: 30px;
+text-align: center;   
+font-size: 20px;
+}
+.partners .main-div .persons {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: left;
+        gap: 60px;
+        width: 140px;
+        margin: auto;
+        
+
+}
+
+.partners .main-div .persons .per-person {
+    box-shadow: 10px 10px 10px 10px gray;
+border-radius: 50px;
+padding: 20px;
+margin: 5px;
+}
+.partners .main-div .persons .per-person .per-person-content {
+    padding: 10px;
+    margin: 10px;
+}
+.partners .main-div .persons .per-person .per-person-content button {
+padding: 10px;
+background-color: blue;
+color: white;
+border-radius: 10px;
+margin: 10px;
+}

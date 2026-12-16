@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - My Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <nav>
+        <h2>My Store</h2>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="shop.html">shop</a></li>
+            <li><a href="cart.html">cart (<span id="cartCount">0</span>)</a></li>
+        </ul>
+    </nav>
+</header>
+    <div class="container">
+        <h2 class="our">Customer Details</h2>
+        <input type="text"  id="name" placeholder="Enter Your Full Name">
+        <input type="number"  id="number" placeholder="Enter Your Contact Number">
+        <input type="text"  id="address" placeholder="Enter Your Full address">
+
+        <h2 class="our">order summary</h2>
+
+        <div id="orderList"></div>
+    <h3 id="total">Total: Rs. 0</h3>
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+    
+
+    <script src="app.js"></script>
+</body>
+</html>

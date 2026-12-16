@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <div class="content">
+
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="class" placeholder="class">
+        <input type="number" id="marks" placeholder="Marks">
+        <button onclick="addStudent()">add student</button>
+        
+        <h1>Student List</h1>
+        
+        <li id="studentList"></li>
+    </div> -->
+
+
+
+    <input type="text" id="task" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+
+    <script>
+        let tasks = [];
+        function addTask(){
+            let task = document.getElementById("task").value;
+            if(task === ""){
+                alert("Please Enter A Task");
+            }else{
+            tasks.push(task);
+            showTasks();
+            document.getElementById("task").value = "";
+            }
+    }
+    function showTasks(){
+        document.getElementById("taskList").innerHTML = "";
+        tasks.map(function(task, index){
+            let li = `
+            <li>
+                ${task} 
+                <button onclick="deleteTask(${index})">Delete</button>
+            </li>
+            `;
+            document.getElementById("taskList").innerHTML += li;
+        })
+    }
+    function deleteTask(index){
+            tasks.splice(index, 1);
+            showTasks();
+        }
+    </script>
+
+<script src="app.js"></script>
+</body>
+</html>

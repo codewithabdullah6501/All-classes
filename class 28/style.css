@@ -1,0 +1,58 @@
+.content {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+.content input {
+    margin: 10px;
+    padding: 10px;
+    background-color: lightblue;
+    border:none;
+    border-radius: 5px;
+    width: 200px;
+    height: 10px;
+}
+.content    button {
+    margin: 10px;
+    padding: 10px;
+    background-color: lightgreen;
+    border:none;
+    border-radius: 5px;
+}
+.content ul {
+    list-style-type: none;
+}
+.content h1 {
+    width: 300px;
+    height: 50px;
+    margin: 0 auto;
+    background-color: lightblue;
+    text-align: center;
+    border-radius: 15px;
+    color: navy;
+}
+input {
+    margin: 10px;
+    padding: 10px;
+    background-color: lightblue;
+    border:none;
+    border-radius: 5px;
+    width: 400px;
+    height: 40px;
+}
+button {
+    margin: 10px;
+    padding: 10px;
+    background-color: lightgreen;
+    border:none;
+    border-radius: 5px;
+    height: 60px;
+}
+ul {
+    list-style-type: none;
+    background-color: lightblue;
+    width: 600px;
+    margin-left: 20px;
+    border-radius: 10px;
+    text-align: center;
+}

@@ -1,0 +1,27 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.banner p {
+    margin: 10px;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    padding-bottom: 300px;
+}
+.banner h2 {
+    margin: 10px;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+.banner {
+background-image: url(images/background.avif);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: top center;
+background-attachment: fixed;
+}

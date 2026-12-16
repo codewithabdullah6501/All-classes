@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Students List</h1>
+    <input id="name" type="text" placeholder="Enter Name">
+    <input id="class" type="text" placeholder="Enter Class">
+    <input id="marks" type="number" placeholder="Enter Marks">
+    <button onclick="addStudent()">Add Student</button>
+    <h2>Student List</h2>
+    <ul id="studentList"></ul>
+
+    <!-- <h1>Local Storage data Practice</h1>
+    <button onclick="saveData()">Save Data</button>
+    <button onclick="getData()">Show Data</button>
+    <button onclick="deleteData()">Delete Data</button>
+    <button onclick="clearData()">Clear All</button>
+<h3 id="result"></h3> -->
+
+
+
+
+<!-- <script>
+    //Object
+    let student = {
+        name: "Ali",
+        Age: 20,
+        Class: "Web Development"
+    }
+    // object to string
+let data = JSON.stringify(student);
+
+    // save data
+function saveData(){
+    localStorage.setItem("student" , data);
+    alert("Data Saved");
+}
+// get date
+function getData(){
+    let result = localStorage.getItem("student");
+    // document.getElementById("result").innerHTML = result;
+    // string to object
+    let studentData = JSON.parse(result);
+    document.getElementById("result").innerHTML =
+    studentData.name + " - " +
+    studentData.Age + " - " +
+    studentData.Class;
+}
+
+
+// delelte specific Data
+function deleteData(){
+    localStorage.removeItem("student");
+    alert("Data Deleted");
+}
+// clear all data
+function clearData(){
+    localStorage.clear();
+    alert("All Data Cleared");
+}
+
+</script> -->
+
+    <script src="app.js"></script>
+</body>
+</html>

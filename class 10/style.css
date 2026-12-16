@@ -1,0 +1,588 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'inter', sans-serif;
+
+}
+
+/* ==================header css start ==================*/
+.head {
+    background-color: rgb(3, 3, 92);
+}
+
+.head .main-header-content {
+    display: flex;
+    padding: 20px;
+    margin: 50px;
+    gap: 900px;
+}
+
+.head .main-header-content .logo img {
+    justify-content: flex-start;
+    width: 200px;
+}
+ 
+.head .main-header-content .links .navi ul {
+    display: flex;
+    justify-content: right;
+    list-style-type: none;
+    align-items: center;
+}
+
+.head .main-header-content .links .navi ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 30px;
+    margin: 30px;
+    justify-content: flex-end;
+    margin: auto;
+}
+
+.head .main-header-content .links .navi ul .investor-button {
+    background-color: #e38614;
+    border-radius: 30px;
+    padding: 10px 10px;
+    margin: auto;
+}
+
+/*================== header css end ==================*/
+
+/*================== body css start ==================*/
+.main-home .home-wrapper {
+    display: flex;
+    padding: 30px 30px;
+    margin: 30px;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.main-home .home-wrapper .images img {
+    width: 600px;
+}
+
+.main-home .home-wrapper .heading h2 {
+    font-size: 50px;
+    margin: 20px;
+}
+
+.main-home .home-wrapper .images {
+    text-align: center;
+}
+
+.main-home .home-wrapper .top-content {
+    padding: 20px;
+    margin: 40px;
+    gap: 50px;
+    font-size: 46px;
+    font-weight: 600;
+    color: rgb(5, 5, 99);
+}
+
+.main-home .home-wrapper .top-content p {
+    font-size: 20px;
+    margin: 20px;
+}
+
+.main-home .home-wrapper .top-content button {
+    background-color: rgb(5, 5, 99);
+    color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+
+.main-home .home-wrapper .images button {
+    background-color: rgb(5, 5, 99);
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.main-home .home-wrapper .images h4 {
+    font-size: 30px;
+}
+
+.main-home .home-wrapper .images p {
+    font-size: 20px;
+
+}
+/*  =========================== interactive =========================== */
+.interactive .top-content-interactive {
+ margin: 30px;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+.interactive .buttons-interactive {
+gap: 40px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.interactive .buttons-interactive button {
+padding: 10px 25px;
+border-radius: 20px;
+font-size: 15px;
+border: 2px solid black;
+}
+.interactive .buttons-interactive button:hover {
+    color: white;
+    background-color: rgb(5, 5, 99);    
+}
+.interactive img {
+margin: 40px;
+width: 1000px;
+}
+.interactive .image-interactive {
+  display: flex;
+align-items: center;
+justify-content: center;  
+}
+/*=========================== partners ===================================*/
+.partners .main-div .top-content-partners {
+    margin: 30px;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+
+.partners .main-div .persons {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: left;
+    gap: 60px;
+    width: 40px;
+    margin: auto;
+}
+
+.partners .main-div .persons .per-person {
+    box-shadow: 10px 10px 10px 10px gray;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.partners .main-div .persons .per-person .per-person-content {
+    padding: 20px;
+    margin: 20px;
+}
+
+.partners .main-div .persons .per-person .per-person-content button {
+    padding: 25px 50px;
+    background-color: white;
+    color: rgb(5, 5, 99);
+    border-radius: 20px;
+    border: 2px solid rgb(4, 4, 49);
+    font-size: 15px;
+    margin: 10px;
+}
+
+/*================================== success stories ================================== */
+.success .main-div-success .top-content-success {
+    margin: 30px;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+
+.success .main-div-success .all-boxes-success {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: left;
+    gap: 60px;
+    width: 40px;
+    margin: auto;
+}
+
+.success .main-div-success .all-boxes-success .per-box {
+    box-shadow: 10px 10px 10px 10px gray;
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.success .main-div-success .all-boxes-success .per-box .per-success-content button {
+    padding: 20px 20px;
+    width: 250px;
+    background-color: rgb(5, 5, 99);
+    color: white;
+    border-radius: 20px;
+    margin: 10px;
+    font-size: 15px;
+    justify-content: left;
+    margin-top: 20px;
+}
+
+.success .main-div-success .all-boxes-success .per-box .per-success-top {
+    background-color: rgb(5, 5, 99);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    width: 500px;
+    height: 150px;
+}
+
+.success .main-div-success .all-boxes-success .per-box .per-success-top h3 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.success .main-div-success .all-boxes-success .per-box .per-success-top h4 {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/*================================== ceos ================================== */
+.ceos .main-div-ceos .all-boxes-ceos {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: left;
+    gap: 80px;
+    width: 40px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.ceos .main-div-ceos .top-content-ceos {
+    margin: 30px;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo .image img {
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    background-color: white;
+    border-radius: 200px;
+    margin: 10px;
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo {
+    background-color: rgb(5, 5, 99);
+    width: 1500px;
+    border-radius: 20px;
+    padding: 70px;
+    justify-content: center;
+    height: 630px;
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo .per-ceo-content h3 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo .per-ceo-content h4 {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo .per-ceo-content p {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    width: 400px;
+    margin-top: 20px;
+    line-height: 35px;
+}
+
+.ceos .main-div-ceos .all-boxes-ceos .per-ceo .per-ceo-content {
+    justify-content: center;
+    text-align: center;
+}
+
+.ceos .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ceos .buttons button {
+    padding: 10px 15px;
+    width: 40px;
+    height: 40px;
+    color: white;
+    background-color: rgb(5, 5, 99);
+    border-radius: 8px;
+    margin: 15px;
+    font-size: 25px;
+}
+/* ================================== strategic match ================================== */
+.strategic .top-content-strategic {
+        margin: 30px;
+    padding: 50px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+.strategic .head-strategic h3 {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+.strategic .main-strategic  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.strategic .main-strategic .each-strategic {
+    box-shadow: 2px 2px 5px 5px rgb(179, 173, 173);
+    width: 200px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: white;
+}
+.strategic .main-strategic .each-strategic:hover{
+    background-color: rgb(5, 5, 99) ;
+    color: white;
+}
+/*================================== growth ================================== */
+.growth .main-div-growth .top-content-growth {
+    margin: 30px;
+    padding: 50px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+
+.growth .main-div-growth .all-growth-boxes {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: center;
+    gap: 30px;
+    width: 40px;
+    margin: auto;
+}
+
+.growth .main-div-growth .all-growth-boxes .per-growth .per-growth-content .per-growth-circle {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(5, 5, 99);
+    color: white;
+    padding: 18px;
+    margin: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 50px;
+    margin-top: 10px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.growth .main-div-growth .all-growth-boxes .per-growth .per-growth-content {
+    width: 250px;
+    border: 1px solid rgb(5, 5, 99);
+    border-radius: 20px;
+    padding: 30px 20px;
+}
+
+.growth .main-div-growth .all-growth-boxes .per-growth .per-growth-content h3 {
+    color: black;
+    font-size: 18px;
+    margin-bottom: 20px;
+    width: 200px;
+    text-align: center;
+    margin: auto;
+}
+
+.growth .main-div-growth .all-growth-boxes .per-growth .per-growth-content h4 {
+    color: black;
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+    width: 250px;
+    margin: auto;
+}
+
+/*================================== news & insights ================================== */
+.news .main-div-news .top-content-news {
+    margin: 30px;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    margin-top: 140px;
+    color: rgb(5, 5, 99);
+}
+
+.news .main-div-news .all-news-news {
+    display: flex;
+    justify-content: center;
+    padding: 70px;
+    margin: 70px;
+    text-align: left;
+    gap: 30px;
+    width: 40px;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.news .main-div-news .all-news-news .per-news .per-news-content {
+    padding: 10px;
+    margin: 10px;
+}
+
+.news .main-div-news .all-news-news .per-news {
+    box-shadow: 10px 10px 10px 10px gray;
+    border-radius: 50px;
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.news .main-div-news .all-news-news .per-news .per-news-content h3 {
+    color: black;
+    font-size: 25px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.news .main-div-news .all-news-news .per-news .per-news-content h4 {
+    color: black;
+    font-size: 15px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.news .main-div-news .all-news-news .per-news .per-news-content p {
+    color: black;
+    font-size: 18px;
+    margin-bottom: 10px;
+    width: 450px;
+    margin-top: 20px;
+    line-height: 25px;
+    text-align: left;
+    height: 220px;
+}
+
+.news .main-div-news .all-news-news .per-news .per-news-content button {
+    padding: 15px 20px;
+    width: 250px;
+    background-color: white;
+    color: rgb(4, 4, 49);
+    border-radius: 20px;
+    border: 2px solid rgb(4, 4, 49);
+    margin: 10px;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.news .main-div-news .all-news-news .per-news {
+    width: 1000px;
+    height: 900px;
+}
+
+/*================== body css end ==================*/
+
+/*================== footer css star ==================*/
+.footer .footer-content .footer-content-main img {
+    width: 400px;
+}
+
+.footer {
+    background-color: rgb(1, 1, 26);
+    padding: 100px;
+}
+
+.footer .footer-content .links-display {
+    display: flex;
+    gap: 150px;
+}
+
+.footer .footer-content {
+    display: flex;
+    gap: 300px;
+}
+
+.footer .footer-content .footer-content-main p {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 550px;
+    color: white;
+}
+
+.footer .footer-content .footer-content-main input {
+    border: 2px solid white;
+    background-color: navy;
+    padding: 15px 80px;
+    border-radius: 10px;
+}
+
+.footer .footer-content .footer-content-main button {
+    background-color: navy;
+    padding: 15px 30px;
+    border-radius: 10px;
+    color: white;
+}
+
+.footer .footer-content .footer-content-main h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.footer .copy-right {
+    text-align: center;
+    color: white;
+    margin: 60px;
+    border-top: 1px solid rgb(66, 62, 62);
+    padding: 30px;
+}
+
+.footer .footer-content .footer-content-links .navi ul li a {
+    color: rgb(235, 217, 217);
+    text-decoration: none;
+}
+
+.footer .footer-content .footer-content-links {
+    color: white;
+}
+.footer .footer-content .footer-content-links h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer .footer-content .footer-content-links .navi ul li {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+.footer .footer-content .footer-content-links {
+    margin: 20px;
+}
+
+/* ==================  footer css end  ==================*/

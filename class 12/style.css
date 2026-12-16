@@ -1,0 +1,70 @@
+.head {
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 15px; 
+    padding: 8px;
+    gap: 150px   ;
+      font-family: 'poppins', sans-serif;
+
+}
+.head .head-links nav li {
+    display: flex;
+}
+.head .head-links nav li ul a{
+text-decoration: none;
+color: black;
+}
+.head .head-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.head .head-links nav li .has-menu .menu {
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+    top: 30px;
+    display: none;
+    box-shadow: 5px 5px 10px 10px rgb(161, 154, 154);
+    width: 230px;
+    text-align: left;
+    align-items: flex-start;
+    padding: 26px;
+    border-radius: 14px;
+    gap: 12px;
+    background-color: white;
+}
+.head .head-links nav li .has-menu:hover .menu{
+    display: flex;
+}
+.head .head-links nav li .has-menu:hover {
+    position: relative;
+}
+
+.top-body {
+    text-align: center;
+    background-image: url(images/home-banner.jpg);
+    background-size: cover;
+}
+.top-body .top-body-content h2{
+color: white;
+font-size: 50px;
+padding-top: 170px;
+width: 850px;
+margin: auto;
+  font-family: 'poppins', sans-serif;
+}
+.top-body .top-body-content p{
+    color: white;
+    padding-bottom: 160px;
+    padding-top: 20px;
+    font-size: 20px;
+      font-family: 'poppins', sans-serif;
+
+}
+.top-body .top-body-content h2 span{
+background-color: #c33f28;
+}

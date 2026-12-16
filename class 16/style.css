@@ -1,0 +1,90 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1920px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+background: #020024;
+background: linear-gradient(162deg, rgba(2, 0, 36, 1) 0%, rgba(20, 20, 97, 1) 55%, rgba(0, 159, 191, 1) 100%);
+}
+
+.menu-wrapper .menu .head-links ul {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+}
+
+.menu-wrapper .menu .head-links ul li a {
+    text-decoration: none;
+    color: white;
+    font-family: "IBM Plex Sans", sans-serif;
+}
+
+.menu-wrapper .left-side img {
+    padding: 10px;
+    margin: 10px;
+    width: 200px;
+}
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero .hero-left {
+    width: 45%;
+    margin: 0 auto;
+}
+.hero .hero-left h2 {
+    font-size: 45px;
+    margin-top: 10px;
+    font-family: "inter", sans-serif;
+}
+.hero .hero-left p {
+    font-size: 26px;
+    margin-top: 10px;
+    font-family: "IBM Plex Sans", sans-serif;
+}
+.hero .hero-left button {
+    margin-top: 10px;
+    padding: 15px 30px;
+    background-color: blue;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    font-family: "IBM Plex Sans", sans-serif;
+    background: #020024;
+background: linear-gradient(162deg, rgba(2, 0, 36, 1) 0%, rgba(20, 20, 97, 1) 55%, rgba(0, 159, 191, 1) 100%);
+}
+
+.hero .hero-right {
+    width: 45%;
+    margin: 0 auto;
+    text-align: center;
+}
+.hero .hero-right img {
+    width: 100%;
+    margin: auto;
+    margin-top: 10px;
+}
+.hero .hero-right h3 {
+font-size: 22px;
+margin-top: 5px;
+    font-family: "inter", sans-serif;
+}
+.hero .hero-right p {
+    font-size: 16px;
+    font-family: "inter", sans-serif;
+margin-top: 5px;
+}
